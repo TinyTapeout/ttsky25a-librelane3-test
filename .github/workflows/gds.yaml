@@ -17,7 +17,7 @@ jobs:
         uses: TinyTapeout/tt-gds-action@librelane
         with:
           pdk: sky130
-          tools-ref: main
+          tools-ref: tech-refactor
           librelane-version: 3.0.0.dev38
 
   precheck:
@@ -28,7 +28,7 @@ jobs:
         uses: TinyTapeout/tt-gds-action/precheck@librelane
         with:
           pdk: sky130
-          tools-ref: main
+          tools-ref: tech-refactor
 
   gl_test:
     needs: gds
